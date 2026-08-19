@@ -1,0 +1,13 @@
+{
+  "name": "a2deb",
+  "version": "1.0.0",
+  "description": "Safely convert AppImage files to installable .deb packages (icon, .desktop, symlink included). Zero-dependency CLI.",
+  "bin": {
+    "a2deb": "./bin/a2deb.js"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "license": "MIT",
+  "os": ["linux"]
+}
