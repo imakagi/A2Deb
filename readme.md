@@ -1,15 +1,15 @@
-# INSTALL
- cd to Project Directory
+# Install
+ Go to the project directory:
  ```
  cd A2Deb
  ```
-Copy to Bin and Grant Access
+Copy it to /usr/local/bin and make it executable:
 
  ```
 sudo cp a2deb.js /usr/local/bin/a2deb && sudo chmod +x /usr/local/bin/a2deb
 ```
 
-# COMMANDS
+# Commands
 ```
 a2deb v1.0.0 - AppImage -> installable .deb, safely
 
@@ -38,7 +38,7 @@ EXAMPLES:
   a2deb info ./MyApp.AppImage
 ```
 
-# KINDLY GIVE US FEEDBACKS REGARDING ANY ISSUES
+# Feedback
 ```
 Email: imakagi@proton.me
 ```
